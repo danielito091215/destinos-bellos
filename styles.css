@@ -1,0 +1,189 @@
+/* ======================================= */
+/* PALETA DE COLORES Y ESTILOS GENERALES */
+/* ======================================= */
+
+:root {
+--color-marfil: #F5F5DC;
+--color-terracota: #C04000;
+--color-oro: #D4AF37;
+--color-verde-oscuro: #013220;
+--color-gris-piedra: #4B453F;
+}
+
+body {
+background-color: var(--color-marfil);
+font-family: 'Times New Roman', serif;
+color: var(--color-gris-piedra);
+line-height: 1.6;
+margin: 0;
+padding: 20px;
+box-sizing: border-box;
+}
+
+/* ======================================= */
+/* TIPOGRAFÍA */
+/* ======================================= */
+
+h1, h2, h3, h4, h5, h6 {
+font-family: 'Georgia', serif;
+text-transform: uppercase;
+letter-spacing: 2px;
+color: var(--color-oro);
+text-align: center;
+text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+font-size: 2.5rem;
+}
+
+h2 {
+font-size: 2rem;
+padding-top: 1rem;
+padding-bottom: 1rem;
+}
+
+a {
+color: var(--color-terracota);
+text-decoration: none;
+border-bottom: 2px solid var(--color-terracota);
+transition: color 0.3s ease;
+}
+
+a:hover {
+color: var(--color-verde-oscuro);
+border-bottom-color: var(--color-verde-oscuro);
+}
+
+/* ======================================= */
+/* ESTRUCTURA Y COMPONENTES VISUALES */
+/* ======================================= */
+
+header {
+background-color: var(--color-gris-piedra);
+color: var(--color-marfil);
+padding: 1.5rem;
+border: 5px solid var(--color-oro);
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+color: var(--color-marfil);
+margin: 0;
+}
+
+header nav ul {
+list-style: none;
+padding: 0;
+display: flex;
+justify-content: center;
+gap: 2rem;
+margin-top: 1rem;
+}
+
+header nav a {
+color: var(--color-marfil);
+padding: 0.5rem 1rem;
+border-bottom: 2px solid transparent;
+}
+
+header nav a:hover {
+border-bottom-color: var(--color-oro);
+}
+
+#destinos {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 2rem;
+padding: 2rem 1rem;
+}
+
+.tarjeta {
+background-color: #E6E6FA; /* Lavanda suave para simular mármol */
+border: 5px solid var(--color-oro);
+border-radius: 5px;
+box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.1);
+overflow: hidden;
+max-width: 800px;
+width: 100%;
+text-align: center;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta img {
+width: 100%;
+height: auto;
+display: block;
+filter: grayscale(100%);
+border: 3px solid #8B4513; /* Bronce */
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.tarjeta h2 {
+font-size: 1.5rem;
+margin: 1rem 0;
+padding: 0;
+color: var(--color-gris-piedra);
+}
+
+.tarjeta p {
+padding: 0 1.5rem 1.5rem;
+text-align: justify;
+color: var(--color-gris-piedra);
+}
+
+/* CONTACTO */
+#contacto {
+padding: 2rem 1rem;
+background-color: rgba(255, 255, 255, 0.8);
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 1rem;
+max-width: 500px;
+margin: 0 auto;
+}
+
+input, textarea {
+padding: 0.75rem;
+border: 1px solid var(--color-gris-piedra);
+border-radius: 4px;
+}
+
+button[type="submit"] {
+background-color: var(--color-terracota);
+color: var(--color-marfil);
+padding: 12px 24px;
+border: none;
+text-transform: uppercase;
+font-weight: bold;
+letter-spacing: 1px;
+cursor: pointer;
+box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+transition: all 0.2s ease;
+}
+
+button[type="submit"]:hover {
+background-color: #A03300;
+box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+transform: translate(2px, 2px);
+}
+
+/* PIE DE PÁGINA */
+footer {
+background-color: var(--color-gris-piedra);
+color: var(--color-marfil);
+text-align: center;
+padding: 1.5rem;
+border-top: 5px solid var(--color-terracota);
+}
